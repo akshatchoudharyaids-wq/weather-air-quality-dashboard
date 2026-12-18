@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather & Air Quality Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div><p class="eyebrow">LIVE CITY CONDITIONS</p><h1>Weather & Air Quality</h1><p class="sub">A simple dashboard for local weather and air quality.</p></div>
+      <div class="mark">☀</div>
+    </header>
+    <form id="searchForm" class="search">
+      <input id="cityInput" value="Pune" aria-label="City name" placeholder="Enter a city, e.g. Pune">
+      <button type="submit">Search</button>
+    </form>
+    <p id="message" class="message">Loading Pune weather…</p>
+    <section class="hero">
+      <div><p id="place" class="eyebrow">PUNE, IN</p><div class="temperature"><span id="temp">--</span><small>°C</small></div><p id="condition">Current conditions</p></div>
+      <div class="weather-icon" id="weatherIcon">☀️</div>
+    </section>
+    <section class="grid">
+      <article class="tile"><span>Feels like</span><strong id="feels">--°C</strong></article>
+      <article class="tile"><span>Humidity</span><strong id="humidity">--%</strong></article>
+      <article class="tile"><span>Wind speed</span><strong id="wind">-- km/h</strong></article>
+      <article class="tile"><span>Air quality (US AQI)</span><strong id="aqi">--</strong><small id="aqiLabel">Waiting for data</small></article>
+    </section>
+    <footer>Weather data: Open-Meteo · Built with HTML, CSS and JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
